@@ -1,0 +1,17 @@
+{
+  "name": "bazi-chart",
+  "version": "0.1.0",
+  "description": "八字排盤網站與排盤引擎",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/bazi.test.mjs",
+    "crosscheck": "node test/crosscheck.mjs",
+    "terms": "node tools/gen-terms.mjs",
+    "serve": "python3 -m http.server 8080 -d docs"
+  },
+  "devDependencies": {
+    "astronomy-engine": "^2.1.19",
+    "lunar-javascript": "^1.7.9"
+  },
+  "private": true
+}
